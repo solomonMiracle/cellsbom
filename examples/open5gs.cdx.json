@@ -1,0 +1,558 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:4068afe7-1f3f-48d0-95c1-6f9f5371f848",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T00:40:21+00:00",
+    "tools": [
+      {
+        "name": "cellsbom",
+        "version": "0.1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "open5gs",
+      "bom-ref": "root",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/bison",
+      "name": "bison",
+      "purl": "pkg:deb/debian/bison",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/cmake",
+      "name": "cmake",
+      "purl": "pkg:deb/debian/cmake",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/debhelper",
+      "name": "debhelper",
+      "purl": "pkg:deb/debian/debhelper",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ],
+      "version": ">= 11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/flex",
+      "name": "flex",
+      "purl": "pkg:deb/debian/flex",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/git",
+      "name": "git",
+      "purl": "pkg:deb/debian/git",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libbson-dev",
+      "name": "libbson-dev",
+      "purl": "pkg:deb/debian/libbson-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libcurl4-gnutls-dev",
+      "name": "libcurl4-gnutls-dev",
+      "purl": "pkg:deb/debian/libcurl4-gnutls-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libgcrypt-dev",
+      "name": "libgcrypt-dev",
+      "purl": "pkg:deb/debian/libgcrypt-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libgnutls28-dev",
+      "name": "libgnutls28-dev",
+      "purl": "pkg:deb/debian/libgnutls28-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libidn-dev",
+      "name": "libidn-dev",
+      "purl": "pkg:deb/debian/libidn-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libmicrohttpd-dev",
+      "name": "libmicrohttpd-dev",
+      "purl": "pkg:deb/debian/libmicrohttpd-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libmongoc-dev",
+      "name": "libmongoc-dev",
+      "purl": "pkg:deb/debian/libmongoc-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libnghttp2-dev",
+      "name": "libnghttp2-dev",
+      "purl": "pkg:deb/debian/libnghttp2-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libsctp-dev",
+      "name": "libsctp-dev",
+      "purl": "pkg:deb/debian/libsctp-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libssl-dev",
+      "name": "libssl-dev",
+      "purl": "pkg:deb/debian/libssl-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libtalloc-dev",
+      "name": "libtalloc-dev",
+      "purl": "pkg:deb/debian/libtalloc-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libtins-dev",
+      "name": "libtins-dev",
+      "purl": "pkg:deb/debian/libtins-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/libyaml-dev",
+      "name": "libyaml-dev",
+      "purl": "pkg:deb/debian/libyaml-dev",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/meson",
+      "name": "meson",
+      "purl": "pkg:deb/debian/meson",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ],
+      "version": ">= 0.43.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:deb/debian/pkg-config",
+      "name": "pkg-config",
+      "purl": "pkg:deb/debian/pkg-config",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "debian Build-Depends: debian/control"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:docker/node@19",
+      "name": "node",
+      "purl": "pkg:docker/node@19",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "Dockerfile base image: docker/webui/Dockerfile"
+        }
+      ],
+      "version": "19"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:docker/ubuntu@${tag}",
+      "name": "ubuntu",
+      "purl": "pkg:docker/ubuntu@${tag}",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "Dockerfile base image: docker/package/Dockerfile"
+        }
+      ],
+      "version": "${tag}"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/gnutls",
+      "name": "gnutls",
+      "purl": "pkg:generic/gnutls",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libcrypto",
+      "name": "libcrypto",
+      "purl": "pkg:generic/libcrypto",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libcurl",
+      "name": "libcurl",
+      "purl": "pkg:generic/libcurl",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        }
+      ],
+      "version": ">=7.52.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libmicrohttpd",
+      "name": "libmicrohttpd",
+      "purl": "pkg:generic/libmicrohttpd",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        },
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/metrics/meson.build"
+        }
+      ],
+      "version": ">=0.9.40"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libmongoc-1.0",
+      "name": "libmongoc-1.0",
+      "purl": "pkg:generic/libmongoc-1.0",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/dbi/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libnghttp2",
+      "name": "libnghttp2",
+      "purl": "pkg:generic/libnghttp2",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        }
+      ],
+      "version": ">=1.18.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libssl",
+      "name": "libssl",
+      "purl": "pkg:generic/libssl",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sbi/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/libtins",
+      "name": "libtins",
+      "purl": "pkg:generic/libtins",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: src/upf/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/mongoc2",
+      "name": "mongoc2",
+      "purl": "pkg:generic/mongoc2",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/dbi/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/talloc",
+      "name": "talloc",
+      "purl": "pkg:generic/talloc",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/core/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/threads",
+      "name": "threads",
+      "purl": "pkg:generic/threads",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/core/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/usrsctp",
+      "name": "usrsctp",
+      "purl": "pkg:generic/usrsctp",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/sctp/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/yaml-0.1",
+      "name": "yaml-0.1",
+      "purl": "pkg:generic/yaml-0.1",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson dependency() via pkg-config: lib/app/meson.build"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/open5gs/freediameter@r1.5.0",
+      "name": "freeDiameter",
+      "purl": "pkg:github/open5gs/freediameter@r1.5.0",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson wrap (wrap-git): subprojects/freeDiameter.wrap"
+        }
+      ],
+      "version": "r1.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/open5gs/libtins@r4.5",
+      "name": "libtins",
+      "purl": "pkg:github/open5gs/libtins@r4.5",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson wrap (wrap-git): subprojects/libtins.wrap"
+        }
+      ],
+      "version": "r4.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/open5gs/prometheus-client-c@open5gs",
+      "name": "prometheus-client-c",
+      "purl": "pkg:github/open5gs/prometheus-client-c@open5gs",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson wrap (wrap-git): subprojects/prometheus-client-c.wrap"
+        }
+      ],
+      "version": "open5gs"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:github/sctplab/usrsctp@0.9.5.0",
+      "name": "usrsctp",
+      "purl": "pkg:github/sctplab/usrsctp@0.9.5.0",
+      "properties": [
+        {
+          "name": "cellsbom:evidence",
+          "value": "meson wrap (wrap-git): subprojects/usrsctp.wrap"
+        }
+      ],
+      "version": "0.9.5.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "pkg:deb/debian/bison",
+        "pkg:deb/debian/cmake",
+        "pkg:deb/debian/debhelper",
+        "pkg:deb/debian/flex",
+        "pkg:deb/debian/git",
+        "pkg:deb/debian/libbson-dev",
+        "pkg:deb/debian/libcurl4-gnutls-dev",
+        "pkg:deb/debian/libgcrypt-dev",
+        "pkg:deb/debian/libgnutls28-dev",
+        "pkg:deb/debian/libidn-dev",
+        "pkg:deb/debian/libmicrohttpd-dev",
+        "pkg:deb/debian/libmongoc-dev",
+        "pkg:deb/debian/libnghttp2-dev",
+        "pkg:deb/debian/libsctp-dev",
+        "pkg:deb/debian/libssl-dev",
+        "pkg:deb/debian/libtalloc-dev",
+        "pkg:deb/debian/libtins-dev",
+        "pkg:deb/debian/libyaml-dev",
+        "pkg:deb/debian/meson",
+        "pkg:deb/debian/pkg-config",
+        "pkg:docker/node@19",
+        "pkg:docker/ubuntu@${tag}",
+        "pkg:generic/gnutls",
+        "pkg:generic/libcrypto",
+        "pkg:generic/libcurl",
+        "pkg:generic/libmicrohttpd",
+        "pkg:generic/libmongoc-1.0",
+        "pkg:generic/libnghttp2",
+        "pkg:generic/libssl",
+        "pkg:generic/libtins",
+        "pkg:generic/mongoc2",
+        "pkg:generic/talloc",
+        "pkg:generic/threads",
+        "pkg:generic/usrsctp",
+        "pkg:generic/yaml-0.1",
+        "pkg:github/open5gs/freediameter@r1.5.0",
+        "pkg:github/open5gs/libtins@r4.5",
+        "pkg:github/open5gs/prometheus-client-c@open5gs",
+        "pkg:github/sctplab/usrsctp@0.9.5.0"
+      ]
+    }
+  ]
+}
