@@ -1,0 +1,12 @@
+[project]
+name = "cellsbom"
+version = "0.1.0"
+description = "CycloneDX SBOMs for open-source cellular network software"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+
+[project.scripts]
+cellsbom = "cellsbom.scan:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
